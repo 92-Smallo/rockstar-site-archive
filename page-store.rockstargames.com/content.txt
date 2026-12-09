@@ -13,9 +13,9 @@
 ⚙ releaseDate: 1700974800000
 ⚙ releaseDate: 1730210400000
 ⚙ releaseDate: 1764648000000
+⚙ releaseDate: 1764784800000
 ⚙ releaseDate: 1764788400000
 ⚙ releaseDate: 1764793800000
-⚙ releaseDate: 1764795600000
 ⚙ releaseDate: 1764806400000
 ⚙ releaseDate: 1764810000000
 ⚙ releaseDate: 1764815400000
@@ -87,10 +87,10 @@ Red Dead Redemption 2 Dynamite Candle by Joya - Product Image 1
 Red Dead Redemption 2 Glass Candle by Joya
 Red Dead Redemption 2 Glass Candle by Joya - Product Image 1
 Red Dead Redemption 2 Screenshot Tee
+Red Dead Redemption Enamel Pins
 Red on Black Red Dead Redemption 2 Logo Tee - Product Image 1
 Red on Black Red Dead Redemption 2 Logo Tee (In Dynamite Canister)
 ROCKSTAR EAGLE
-Rockstar Games Enamel Pins
 Rockstar Games Launcher
 Rockstar Games New Era Snapback Hat - Black
 Rockstar Games, Inc. | Rockstar Games and R* are marks and logos of Take-Two Interactive. All rights reserved. All trademarks referenced herein are properties of their respective owners.
@@ -107,7 +107,7 @@ RockstarStore Manatees Hat 01
 RockstarStore Manatees StarterJacket 01 R02
 RockstarStore Map 01
 RockstarStore PinSet GTAV 01 R02 Deliv
-RockstarStore PinSet Rockstar 01 R02 Deliv
+RockstarStore PinSet RedDead 01 R02 Deliv
 RockstarStore PinSet TrilogyA 01 R02 Deliv
 RockstarStore SnapbackBlack 01
 RockstarStore T-Shirt GTAIII 01 R01 Deliv
