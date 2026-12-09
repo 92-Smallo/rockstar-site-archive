@@ -5,6 +5,8 @@
 ⚙ releaseDate: 1416268800000
 ⚙ releaseDate: 1428969600000
 ⚙ releaseDate: 1540526400000
+⚙ releaseDate: 1540537200000
+⚙ releaseDate: 1641020400000
 ⚙ releaseDate: 1647302400000
 ⚙ releaseDate: 1692244800000
 ⚙ releaseDate: 1697169600000
@@ -13,7 +15,9 @@
 ⚙ releaseDate: 1764648000000
 ⚙ releaseDate: 1764788400000
 ⚙ releaseDate: 1764793800000
+⚙ releaseDate: 1764795600000
 ⚙ releaseDate: 1764806400000
+⚙ releaseDate: 1764810000000
 ⚙ releaseDate: 1764815400000
 ⚙ releaseDate: 1764816600000
 ⚙ releaseDate: 1764817200000
@@ -63,6 +67,7 @@ GTAVI WinwoodWalls PromoBanner 960x960 Deliv
 GTAVI_PreOrderWebstore_HomepageHeroSquare_2048x2048_R02
 I Heart VC Baseball Bat
 Keep Vice Nice Canvas Tote
+Low stock
 Main
 Map product page
 MHS-Vl-Lockup
@@ -77,7 +82,15 @@ Privacy Policy
 Red Dead Online: Gold Bars
 Red Dead Redemption
 Red Dead Redemption 2
+Red Dead Redemption 2 Dynamite Candle by Joya
+Red Dead Redemption 2 Dynamite Candle by Joya - Product Image 1
+Red Dead Redemption 2 Glass Candle by Joya
+Red Dead Redemption 2 Glass Candle by Joya - Product Image 1
+Red Dead Redemption 2 Screenshot Tee
+Red on Black Red Dead Redemption 2 Logo Tee - Product Image 1
+Red on Black Red Dead Redemption 2 Logo Tee (In Dynamite Canister)
 ROCKSTAR EAGLE
+Rockstar Games Enamel Pins
 Rockstar Games Launcher
 Rockstar Games New Era Snapback Hat - Black
 Rockstar Games, Inc. | Rockstar Games and R* are marks and logos of Take-Two Interactive. All rights reserved. All trademarks referenced herein are properties of their respective owners.
@@ -94,12 +107,14 @@ RockstarStore Manatees Hat 01
 RockstarStore Manatees StarterJacket 01 R02
 RockstarStore Map 01
 RockstarStore PinSet GTAV 01 R02 Deliv
+RockstarStore PinSet Rockstar 01 R02 Deliv
 RockstarStore PinSet TrilogyA 01 R02 Deliv
 RockstarStore SnapbackBlack 01
 RockstarStore T-Shirt GTAIII 01 R01 Deliv
 RockstarStore T-Shirt GTASA 01 R02 Deliv
 RockstarStore T-Shirt GTAV 01 R02 Deliv
 RockstarStore T-Shirt GTAVC 01 R04 Deliv
+RockstarStore T-Shirt RDR2 01 R02a Deliv
 RockstarStore Tote 01
 RockstarStore TShirt Baddie 01
 RockstarStore TShirt Tonal 01
